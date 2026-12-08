@@ -671,7 +671,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <style>.import-panel{border-top:1px solid #bccdcc;margin:24px 0;padding-top:20px}label{display:block;font-size:12px;margin:10px 0 5px}input,textarea{width:100%;max-width:100%;font:inherit;font-size:13px;padding:8px;border:1px solid #bccdcc;border-radius:6px}textarea{resize:vertical}.address-card{border:1px solid #bccdcc;padding:10px;margin:12px 0;border-radius:8px}.address-card h3{font-size:13px;overflow-wrap:anywhere}.address-card button{font-size:12px;padding:7px}.candidates button{display:block;width:100%;margin-top:8px;text-align:left}#import-status{font-size:13px;line-height:1.5;margin:12px 0}#stops li span{overflow-wrap:anywhere;min-width:0}.depot-row{display:flex;gap:6px}.depot-row button{white-space:nowrap}#depot-options button{display:block;width:100%;margin-top:6px;text-align:left;font-size:12px}#optimize-hint{margin:6px 0 0;color:#8a4b00}.row-status{font-size:13px;margin:4px 0;font-weight:600}.status-exata,.status-escolhida,.status-manual{border-left:5px solid #1d6b8f}.status-aproximada{border-left:5px solid #ad5900}.status-ambigua,.status-nao-encontrada,.status-erro{border-left:5px solid #b3261e}.status-a-procurar{opacity:.7}.address-card details{margin-top:8px;font-size:12px}
 .sheet-map{background:#fff;border:2px solid #136b5b;border-radius:12px;padding:12px;margin:12px 0}.sheet-map h3{font-size:15px;margin:0 0 6px;overflow-wrap:anywhere}.sheet-map select{width:100%;font:inherit;font-size:15px;padding:8px;border:1px solid #bccdcc;border-radius:6px;background:#fff}.sheet-map .check{display:flex;gap:8px;align-items:center;font-size:14px}.sheet-map .check input{width:auto}.sheet-map .preview{font-size:13px;padding-left:20px;overflow-wrap:anywhere}.sheet-map .primary{margin:8px 0}.tip{background:#eef5f3;border-radius:8px;padding:8px 10px;margin:4px 0 8px}#organize-report details{margin:8px 0}#organize-report li{overflow-wrap:anywhere}
 #organize-text{background:#173f45;color:#fff;border-color:#173f45}
-.photo-btn{display:flex;align-items:center;justify-content:center;min-height:56px;margin:10px 0 6px;border-radius:12px;background:#136b5b;color:#fff;font-size:17px;font-weight:650;cursor:pointer;text-align:center;padding:10px}.photo-btn:hover{background:#0d5548}.photo-btn.disabled{opacity:.45;pointer-events:none}.photo-btn:has(+ #photo-file:focus-visible){outline:3px solid #da961d;outline-offset:2px}aside{position:relative}.visually-hidden{position:absolute!important;top:0;left:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;opacity:0}.ocr-raw{white-space:pre-wrap;font-size:12px;background:#f4f7f6;padding:8px;border-radius:6px;max-height:220px;overflow:auto}#ocr-cancel{width:100%;margin:4px 0}
+.photo-btn{display:flex;align-items:center;justify-content:center;min-height:56px;margin:10px 0 6px;border-radius:12px;background:#136b5b;color:#fff;font-size:17px;font-weight:650;cursor:pointer;text-align:center;padding:10px}.photo-btn:hover{background:#0d5548}.photo-btn-alt{background:#fff;color:#136b5b;border:2px solid #136b5b;min-height:48px;font-size:16px}.photo-btn-alt:hover{background:#eef6f4}.photo-btn:has(+ #photo-camera:focus-visible){outline:3px solid #da961d;outline-offset:2px}.photo-btn.disabled{opacity:.45;pointer-events:none}.photo-btn:has(+ #photo-file:focus-visible){outline:3px solid #da961d;outline-offset:2px}aside{position:relative}.visually-hidden{position:absolute!important;top:0;left:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;opacity:0}.ocr-raw{white-space:pre-wrap;font-size:12px;background:#f4f7f6;padding:8px;border-radius:6px;max-height:220px;overflow:auto}#ocr-cancel{width:100%;margin:4px 0}
 .tabs{display:flex;gap:6px;position:sticky;top:0;z-index:20;background:#f4f7f6;padding:0 0 14px;margin:0}
 .tabs button{flex:1;min-height:48px;font-weight:650;font-size:15px}
 .tabs button[aria-selected=true]{background:#173f45;color:#fff;border-color:#173f45}
@@ -761,7 +761,7 @@ a.nav-btn:focus-visible{outline:3px solid #da961d;outline-offset:2px}
 .info-edit label{font-size:.8rem;display:flex;flex-direction:column;gap:2px}
 .info-edit .wide{grid-column:1/-1}
 </style></head><body>
-<header><div><h1>Rotas Entregas <span id="zone-title" class="zone-title">· Aveiro</span></h1><p>Um armazém. Várias entregas. Uma rota circular.</p></div><span class="badge">v4.0 · AVEIRO E VISEU NUMA SÓ APP</span></header>
+<header><div><h1>Rotas Entregas <span id="zone-title" class="zone-title">· Aveiro</span></h1><p>Um armazém. Várias entregas. Uma rota circular.</p></div><span class="badge">v4.1 · AVEIRO E VISEU NUMA SÓ APP</span></header>
 <div id="net-banner" role="alert" hidden>Sem Internet. A lista, os estados e o progresso continuam a funcionar e ficam guardados. O mapa, a pesquisa de moradas e o recálculo precisam de Internet; o Google Maps e o Waze podem funcionar com mapas offline dessas apps.</div>
 <main data-view="planear"><aside>
 <nav class="tabs" role="tablist" aria-label="Secções"><button role="tab" id="tab-entregas" data-view="entregas" aria-selected="false">Entregas</button><button role="tab" data-view="planear" aria-selected="true">Planear</button><button role="tab" class="tab-map" data-view="mapa" aria-selected="false">Mapa</button></nav>
@@ -779,7 +779,7 @@ a.nav-btn:focus-visible{outline:3px solid #da961d;outline-offset:2px}
 <section class="import-panel" aria-label="Importar moradas">
 <h2>Importar moradas</h2>
 <p class="hint">Fotografia da folha, Excel (.xlsx), CSV ou TXT · até 100 entregas. Tudo é lido só neste dispositivo; nomes e telefones não são usados.</p>
-<label for="photo-file" id="photo-label" class="photo-btn">📷 Fotografar ou escolher foto da folha</label><input id="photo-file" class="visually-hidden" type="file" accept="image/*" multiple><button id="ocr-cancel" hidden>Cancelar leitura da fotografia</button><p class="hint">Folha A4, guia ou etiquetas · até 6 fotos (páginas) de cada vez. Tira a foto de frente, com boa luz e a folha inteira. Uma app de digitalizar também serve: guarda a digitalização como imagem (JPG).</p>
+<label for="photo-camera" id="camera-label" class="photo-btn">📷 Tirar fotografia da folha</label><input id="photo-camera" class="visually-hidden" type="file" accept="image/*" capture="environment"><div id="photo-queue" hidden><p class="hint" id="photo-queue-text"></p><div class="actions"><button class="primary" id="photo-queue-read">Ler as fotografias</button><button id="photo-queue-clear">Apagar</button></div></div><label for="photo-file" id="photo-label" class="photo-btn photo-btn-alt">🖼️ Escolher fotos da galeria</label><input id="photo-file" class="visually-hidden" type="file" accept="image/*" multiple><button id="ocr-cancel" hidden>Cancelar leitura da fotografia</button><p class="hint">Folha A4, guia ou etiquetas · até 6 fotos (páginas) de cada vez. Tira a foto de frente, com boa luz e a folha inteira. Uma app de digitalizar também serve: guarda a digitalização como imagem (JPG).</p>
 <label for="address-file">Carregar ficheiro (PDF da guia, Excel, CSV ou TXT)</label><input id="address-file" type="file" accept=".pdf,application/pdf,.xlsx,.csv,.txt,text/plain,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
 <div id="sheet-map" class="sheet-map" hidden></div>
 <label for="default-locality">Localidade por omissão</label><input id="default-locality" value="Aveiro" maxlength="100">
@@ -2811,6 +2811,17 @@ async function readPhotos(files) {
 
 // ---------- ligação à interface existente ----------
 byId('photo-file').onchange = event => {const files = [...event.target.files]; event.target.value = ''; readPhotos(files);};
+// Câmara: uma página de cada vez (o atributo capture abre a câmara diretamente); as páginas juntam-se e lêem-se no fim.
+let photoQueue = [];
+function drawPhotoQueue() {
+  const box = byId('photo-queue'); box.hidden = !photoQueue.length;
+  byId('photo-queue-text').textContent = photoQueue.length + (photoQueue.length === 1 ? ' página fotografada.' : ' páginas fotografadas.') + (photoQueue.length < 6 ? ' Se a folha tiver mais páginas, toca em «Fotografar mais uma página»; quando acabares, carrega em «Ler as fotografias».' : ' Máximo de 6 páginas atingido.');
+  byId('camera-label').textContent = photoQueue.length ? '📷 Fotografar mais uma página' : '📷 Tirar fotografia da folha';
+  refreshImportControls();
+}
+byId('photo-camera').onchange = event => {const file = event.target.files[0]; event.target.value = ''; if (!file || photoQueue.length >= 6) return; photoQueue.push(file); drawPhotoQueue();};
+byId('photo-queue-read').onclick = () => {const files = photoQueue; photoQueue = []; drawPhotoQueue(); readPhotos(files);};
+byId('photo-queue-clear').onclick = () => {photoQueue = []; drawPhotoQueue(); importStatus('Fotografias apagadas.');};
 byId('ocr-cancel').onclick = () => {if (ocrJob) {ocrJob.cancelled = true; ocrJob.worker?.terminate().catch(() => {}); ocrJob = null; importStatus('Leitura da fotografia cancelada.'); refreshImportControls();}};
 byId('address-file').onchange = async event => {
   const file = event.target.files[0];
@@ -2829,8 +2840,11 @@ refreshImportControls = function () {
   refreshImportControlsBase();
   const reading = Boolean(ocrJob);
   const locked = Boolean(active || addressRequest) || reading;
-  for (const id of ['organize-text', 'photo-file', 'address-file', 'review-addresses']) byId(id).disabled = locked;
+  for (const id of ['organize-text', 'photo-file', 'address-file', 'review-addresses', 'photo-queue-read', 'photo-queue-clear']) byId(id).disabled = locked;
+  const queueFull = typeof photoQueue !== 'undefined' && photoQueue.length >= 6;
+  byId('photo-camera').disabled = locked || queueFull;
   byId('photo-label').classList.toggle('disabled', locked);
+  byId('camera-label').classList.toggle('disabled', locked || queueFull);
   byId('ocr-cancel').hidden = !reading;
   const go = byId('sheet-go'); if (go && locked) go.disabled = true;
 };
